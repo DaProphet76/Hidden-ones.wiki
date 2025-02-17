@@ -1,4 +1,6 @@
-# Jonathan Reeves AKA Johnathan Malachi, Aka John Malachi, AKA Malaki - Character Overview
+# Jonathan Reeves - Character Overview
+
+Also Known as: Johnathan Malachi, Aka John Malachi, AKA Malaki 
 
 ## 1. Basic Information
 - **Full Name:** Jonathan Reeves (later to be changed to John Malachi)
